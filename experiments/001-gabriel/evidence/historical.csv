@@ -1,0 +1,7 @@
+generation,configuration,audio_s,cpu_s,cpu_s_per_captured_audio_min,peak_memory_mib,memory_metric,mean_memory_mib,wer_pct
+EXP003,NORMAL,,91.1,45.0,303.8,historical cgroup-derived,212.6,3.0
+EXP003,LIGHT AF,,54.0,26.6,336.7,historical cgroup-derived,226.1,2.0
+EXP003,YOLO,,58.7,29.0,287.8,historical cgroup-derived,189.1,2.0
+consolidated Python,standard,56.8,,62.1,274.5,peak RSS,,
+consolidated Python,lightaf,56.8,,54.5,268.0,peak RSS,,
+consolidated Python,yolo,56.8,,54.2,278.7,peak RSS,,

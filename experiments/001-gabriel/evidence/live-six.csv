@@ -1,0 +1,7 @@
+device,pipeline,audio_s,runtime_s,cpu_s,mean_pss_mib,peak_pss_mib,peak_cgroup_mib,pre_cpu_s,post_cpu_s,pre_ending_pss_mib,release_status,release_s,ending_pss_mib,first_text_ms,stop_to_final_ms
+desktop,STANDARD,7.9,8.77,5.962,214.9,319.9,267.6,0.001,0.040,22.4,superseded,,250.4,3375,811
+desktop,LIGHT AF,7.6,8.07,2.810,139.2,243.0,216.0,0,0.016,0.2,superseded,,158.0,3580,810
+desktop,EXIOM,6.1,6.82,2.218,109.0,220.7,208.2,0,0.001,0,released,5.2,0,4978,812
+mobile,STANDARD,6.7,7.58,3.943,254.7,330.8,275.9,0.001,0.116,250.4,released,600.3,219.3,3913,828
+mobile,LIGHT AF,5.7,6.53,2.743,163.8,244.2,217.2,0,0.011,158.0,released,95.6,0.5,3676,813
+mobile,EXIOM,7.0,7.86,2.192,106.8,227.8,205.6,0,0,0,released,5.5,0,5324,830

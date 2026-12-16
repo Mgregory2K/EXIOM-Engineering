@@ -1,0 +1,16 @@
+workload,pipeline,audio_s,cpu_s,mean_pss_mib,peak_pss_mib,peak_cgroup_mib,first_text_ms,final_p50_ms,final_p95_ms,stop_to_idle_ms,provisional_updates
+cold,STANDARD,52.3,32.4,217,310,284,3447,1848,1849,1213,16
+cold,LIGHT AF,52.3,20.8,152,264,256,5058,1158,1159,827,12
+cold,EXIOM,52.3,14.8,123,246,220,5452,1150,1152,822,5
+warm,STANDARD,52.3,38.5,233,310,285,3448,1847,1849,1211,16
+warm,LIGHT AF,52.3,20.4,164,247,223,5049,1148,1149,808,12
+warm,EXIOM,52.3,15.2,123,245,220,5452,1152,1150,828,5
+benchmark,STANDARD,122.1,82.92,234.1,309.8,288.6,3446,1846,2246,679,40
+benchmark,LIGHT AF,122.1,53.25,164.3,248.3,225,4674,1070,1271,710,36
+benchmark,EXIOM,122.1,40.777,135.3,249.3,227.3,6260,1058,1459,697,21
+interruption,STANDARD,52.3,35.6,233,310,291,3453,1854,1857,1227,14
+interruption,LIGHT AF,52.3,20.5,166,248,230,5063,1161,4362,826,12
+interruption,EXIOM,52.3,15,120,246,226,5444,1144,4345,810,5
+five start-stop cycles,STANDARD,18,13.9,235,310,291,,,,,
+five start-stop cycles,LIGHT AF,18,9.5,165,248,230,,,,,
+five start-stop cycles,EXIOM,18,6.6,77,242,224,,,,,

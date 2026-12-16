@@ -1,0 +1,7 @@
+population,pipeline,captures,audio_s,runtime_cpu_s,reported_cpu_s_per_audio_min
+subsequent_26,STANDARD,3,82.5,56.690,41.229
+subsequent_26,LIGHT AF,9,262.7,126.249,28.835
+subsequent_26,EXIOM,14,269.7,91.100,20.267
+all_35_including_repair,STANDARD,6,104.1,72.339,41.694
+all_35_including_repair,LIGHT AF,12,283.0,136.508,28.942
+all_35_including_repair,EXIOM,17,289.8,98.660,20.427
