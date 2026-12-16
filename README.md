@@ -8,6 +8,17 @@ EXIOM is an outcome-directed, language-agnostic AI software engineering methodol
 
 This repository documents a research hypothesis and its first case study, not a universal performance claim, an agent framework or a production-ready application.
 
+## Start here: use EXIOM today
+
+No new framework, software installation or programming language to learn. Use the coding agent and hardware you already have.
+
+- [Five-minute quickstart](START-HERE.md)
+- [Practitioner guide](PRACTITIONER-GUIDE.md)
+- Copy a prompt: [new product](prompts/new-product.md) · [existing product](prompts/existing-product.md) · [evaluate](prompts/evaluate-product.md) · [continuous improvement](prompts/continuous-improvement.md)
+- [Worked example: personal expense tracker](examples/personal-expense-tracker.md)
+
+The practitioner material is a proposed application of the research methodology, not an independently validated guarantee of results. The prompt templates are intended for pasting into your own AI coding assistant; no broader redistribution license is granted.
+
 ## Research
 - [Methodology and research protocol](METHODOLOGY.md)
 - [Prior art and differentiation](REFERENCES.md)
